@@ -1626,16 +1626,15 @@
 		)
 	)
 	(gr_rect
-		(start 70 33)
-		(end 150 80)
-		(radius 1)
+		(start 67 32.5)
+		(end 152 87.5)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "ac0d91b0-c3a9-4f98-bb2f-e29f60fb45ee")
+		(uuid "eb953475-4a06-4a02-ae7d-c5bf9fbad303")
 	)
 	(segment
 		(start 112 43)
